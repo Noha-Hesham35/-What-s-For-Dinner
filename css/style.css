@@ -1,0 +1,368 @@
+body {
+    background-color: #FFFBEB;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+.bigFather {
+    border-radius: 20px;
+    border: 1px solid #FFEDD4;
+    margin-bottom: 15px;
+}
+
+.col-lg-5,
+.col-lg-7 {
+    height: 700px;
+    border-radius: 20px;
+}
+
+.col-lg-5 {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.col-lg-7 .inner {
+    padding: 40px;
+}
+
+.col-lg-7 {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    height: 700px;
+}
+
+.col-lg-7 .inner {
+
+
+    margin-right: 3px;
+    margin-top: 10px;
+}
+
+
+
+figure img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+figure {
+    height: 700px;
+    overflow: hidden;
+    border-radius: 20px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.test {
+    width: 90%;
+    margin: auto;
+}
+
+figure .top {
+    top: 20px;
+    left: 20px;
+}
+
+figure .bottom {
+    bottom: 20px;
+    left: 25px;
+    width: 90%;
+    padding: 25px 20px 8px;
+}
+
+figure .top .review {
+    font-size: 12px;
+    color: #6a7282;
+}
+
+figure .top .rate {
+    font-size: 14px;
+}
+
+figure .top .fa-star,
+.fa-clock,
+.fa-fire-burner,
+.fa-users {
+    font-size: 14px;
+}
+
+figure .bottom .fa-clock,
+.fa-fire-burner,
+.fa-users {
+    font-size: 18px;
+}
+
+figure .bottom .time {
+    font-size: 12px;
+}
+
+figure .bottom .prep {
+    font-size: 14px;
+}
+
+
+figure .bottom .cook {
+    font-size: 12px;
+}
+
+figure .bottom .coTime {
+    font-size: 14px;
+}
+
+figure .bottom .serv {
+    font-size: 12px;
+}
+
+figure .bottom .my-serv {
+    font-size: 14px;
+}
+
+.right button {
+    background-color: #FFEDD4;
+    padding: 12px;
+}
+
+.right button:hover {
+    background-color: #FFD6A7;
+}
+
+.left .green {
+    background-color: #DBFCE7;
+    padding: 3px 12px;
+    font-size: 12px;
+    color: #008236;
+}
+
+.left .bluee {
+    background-color: #DBEAFE;
+    padding: 3px 12px;
+    font-size: 12px;
+    color: #1447e6;
+}
+
+
+.left h3 {
+    font-size: 24px;
+}
+
+.left .finalll {
+    color: #4a5565;
+    font-size: 14px;
+}
+
+
+.mid {
+    background-color: #FEF2F2;
+    padding: 15px 13px;
+    border-left: 4px solid #FB2C36;
+}
+
+.mid .para-t {
+    color: #9f0712;
+}
+
+.mid .para-b {
+    color: #e7000b;
+    font-size: 14px;
+}
+
+.nav-pills .nav-link {
+    color: #6A7282;
+    transition: all 0.01s;
+    font-weight: 600;
+    font-size: 12PX;
+}
+
+.expect:hover {
+    color: #364153;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+    color: #F54900;
+    background-color: transparent;
+    border-bottom: 2px solid #F54900;
+    border-radius: 0;
+}
+
+.nav-pills .nav-link.active:hover {
+    color: #364153;
+}
+
+.nav-pills {
+    padding-bottom: 15px;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+
+.nutrition .one {
+    background-color: #FFEDD4;
+    width: 42px;
+    height: 42px;
+}
+
+.nutrition .two {
+    background-color: #DBEAFE;
+    width: 42px;
+    height: 42px;
+}
+
+.nutrition .three {
+    background-color: #FEF9C2;
+    width: 42px;
+    height: 42px;
+}
+
+.nutrition .four {
+    background-color: #FFE2E2;
+    width: 42px;
+    height: 42px;
+}
+
+.nutrition .five {
+    background-color: #DBFCE7;
+    width: 42px;
+    height: 42px;
+}
+
+.nutrition .six {
+    background-color: #FCE7F3;
+    width: 42px;
+    height: 42px;
+}
+
+.nutrition .fir-pa {
+    background-color: #F9FAFB;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.nutrition .fw-bold {
+    font-size: 20px;
+}
+
+.ingredients {
+    background-color: #FFF9EC;
+}
+
+.ingredients .my-circ {
+    background-color: #FF6900;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    font-size: 12px;
+    margin-right: 10px;
+}
+
+.instructions {
+    width: 670px;
+    height: 300px;
+    overflow-y: auto;
+    line-height: 1.6;
+    margin-top: 25px;
+    margin-right: 200px;
+}
+
+.instructions .my-squ {
+    background-color: #FF6900;
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    font-size: 20px;
+}
+
+.instructions .take-space {
+    margin-bottom: 10px;
+}
+
+.instructions::-webkit-scrollbar {
+    width: 6px;
+}
+
+.instructions::-webkit-scrollbar-track {
+    background: white;
+}
+
+.instructions::-webkit-scrollbar-thumb {
+    background: #FFDBD2;
+    border-radius: 10px;
+}
+
+.instructions::-webkit-scrollbar-thumb:hover {
+    background: #B46653;
+}
+
+.chefsTips .cir-true {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #E17100;
+    font-size: 10px;
+}
+
+.chefsTips .fath {
+    background-color: #FFFBEB;
+    border-left: 4px solid #FFBA03;
+    padding: 13px;
+    border-radius: 10px;
+    column-gap: 11px;
+}
+
+.last-sec {
+    border-top: 1px solid #E5E7EB;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+.last-sec button {
+    background-image: linear-gradient(to right, #FF6500, #FA2D35);
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition: all 0.4s;
+
+}
+
+.last-sec button:hover {
+    transform: scale(1.1);
+}
+
+.last-sec button:hover {
+    background-image: linear-gradient(to right, #F54800, #E80008);
+}
+
+.last-sec .fa-rotate {
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+nav {
+    box-shadow: 0px 0px 5px #E7E3D5;
+}
+
+nav .leftt h1 {
+    font-size: 18px;
+}
+
+nav .leftt p {
+    font-size: 12px;
+    color: #6a7282;
+}
+
+nav .leftt .myOrange {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #FF5A00;
+    box-shadow: 0px 0px 2px gray;
+}
+
+nav .rightt div img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid red;
+}
+
+nav .rightt .nav-link:hover {
+    color: #F54900;
+}
